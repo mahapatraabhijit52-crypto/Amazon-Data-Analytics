@@ -184,5 +184,5 @@ The dashboard is structured around a **Clean Canvas layout** (gridlines hidden, 
 
 ## 8. Authors & License
 
-* **Author**: Senior Business Intelligence Engineer & Data Analytics Specialist, Amazon India
+* **Author**: mahapatraabhijit52-crypto
 * **License**: Commercial / Private Proprietary
